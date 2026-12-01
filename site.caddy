@@ -1,0 +1,9 @@
+eunuch.top {
+	import site_defaults
+	root * /srv/webapps/eunuch.top/current/public
+	file_server
+}
+
+www.eunuch.top {
+	redir https://eunuch.top{uri} 308
+}
