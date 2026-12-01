@@ -11,20 +11,42 @@ body {
 
 main {
   box-sizing: border-box;
-  max-width: 54rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  gap: 0.75rem;
+  block-size: 100vh;
+  block-size: 100svh;
+  max-inline-size: 48rem;
   margin-inline: auto;
-  padding: clamp(0.75rem, 3vw, 2rem);
+  padding: clamp(0.625rem, 2.5vmin, 1.5rem);
+}
+
+.poster-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 6rem;
+  aspect-ratio: 3 / 4;
 }
 
 .poster {
   display: block;
-  width: 100%;
+  width: auto;
   height: auto;
+  max-inline-size: 100%;
+  max-block-size: 100%;
   box-shadow: 0 0.75rem 2.5rem #060713;
 }
 
 .poster-links {
-  margin-top: 1.25rem;
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  text-align: center;
 }
 
 a {
@@ -32,12 +54,19 @@ a {
   text-underline-offset: 0.2em;
 }
 
-details {
-  margin-top: 0.75rem;
+details[open] {
+  flex-basis: 100%;
 }
 
 summary {
   cursor: pointer;
+}
+
+ul {
+  max-inline-size: 34rem;
+  margin: 0.75rem auto 0;
+  padding-inline-start: 1.5rem;
+  text-align: start;
 }
 
 li + li {
