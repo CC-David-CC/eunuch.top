@@ -14,7 +14,6 @@ main {
   display: flex;
   flex-direction: column;
   justify-content: safe center;
-  gap: 0.75rem;
   block-size: 100vh;
   block-size: 100svh;
   max-inline-size: 48rem;
@@ -26,7 +25,7 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-block-size: 6rem;
+  min-block-size: 0;
   aspect-ratio: 3 / 4;
 }
 
@@ -39,44 +38,11 @@ main {
   box-shadow: 0 0.75rem 2.5rem #060713;
 }
 
-.poster-links {
-  display: flex;
-  flex: none;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: baseline;
-  gap: 0.25rem 1rem;
-  text-align: center;
-}
-
-a {
-  color: inherit;
-  text-underline-offset: 0.2em;
-}
-
-details[open] {
-  flex-basis: 100%;
-}
-
-summary {
-  cursor: pointer;
-}
-
-ul {
-  max-inline-size: 34rem;
-  margin: 0.75rem auto 0;
-  padding-inline-start: 1.5rem;
-  text-align: start;
-}
-
-li + li {
-  margin-top: 0.25rem;
-}
-
 .visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
+  margin: 0;
   padding: 0;
   overflow: hidden;
   clip-path: inset(50%);
